@@ -4,6 +4,7 @@ Welcome to the ChloroWeb wiki!
 django-admin startproject mysite .
 python manage.py migrate
 python manage.py startapp blog # 이후 mysite/setting.py INSTALLED_APP 에 blog 추가
+# settings installed apps 에 blog 추가
 ```
 
 ```python
